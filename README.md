@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @CrazyHuiLiang
-- 👀 I’m interested in theory of os
+- 👀 Nice to meet you
 
 <!---
 CrazyHuiLiang/CrazyHuiLiang is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
